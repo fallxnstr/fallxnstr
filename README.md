@@ -1,4 +1,4 @@
-# [Nazar Petrushka]
+# Nazar Petrushka
 
 I'm a computer science student who is building desktop apps, command-line tools,
 and interactive visualizations. A Rust budget tracker is being encompassed by my projects,
