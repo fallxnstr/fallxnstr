@@ -1,8 +1,8 @@
 # Nazar Petrushka
 
-I'm a computer science student who is building desktop apps, command-line tools,
-and interactive visualizations. I have a bunch of projects that you can find on my profile, most of them are private,
-due to being hosted / used. A few of the include: Budget Trackers, Algorithms, API & RestAPI Apps, etc..
+I am an AI & Software Engineer, and currently studying Computer Science. A lot of my projects are private,
+due to being hosted / used. A few of the public ones include: Budget Trackers, Algorithms, API & RestAPI Apps, etc..
+
 ## Selected Projects
 
 - [Budget Tracker](https://github.com/fallxnstr/BudgetTracker-Legacy) -  A budget tracker hosted on Vercel and Supabase, legacy version is a Rust and Slint desktop app that entries income and expenses, is modifying your balance, and saves changes between sessions, in real-world scenarios.
