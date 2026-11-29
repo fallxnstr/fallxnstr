@@ -1,10 +1,8 @@
 # Nazar Petrushka
 
 I'm a computer science student who is building desktop apps, command-line tools,
-and interactive visualizations. A Rust budget tracker is being encompassed by my projects,
-a weather forecasting tool, and a Python app that's showing how A* finds a path, to a significant degree.
-What's more, i'm interested in building applications that are making everyday tasks easier.
-
+and interactive visualizations. I have a bunch of projects that you can find on my profile, most of them are private,
+due to being hosted / used. A few of the include: Budget Trackers, Algorithms, API & RestAPI Apps, etc..
 ## Selected Projects
 
 - [Budget Tracker](https://github.com/fallxnstr/BudgetTracker-Legacy) -  A budget tracker hosted on Vercel and Supabase, legacy version is a Rust and Slint desktop app that entries income and expenses, is modifying your balance, and saves changes between sessions, in real-world scenarios.
