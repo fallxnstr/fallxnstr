@@ -13,6 +13,9 @@ due to being hosted / used.
 ![Terminal-style ASCII banner for fallxnstr](./fallxnstr-ascii-banner.gif)
 
 
+Connect on LinkedIn](https://www.linkedin.com/in/nazar-petrushka/)
+
+
 Hi, I'm Nazar. I started programming when I was 12 years old, and I've loved it ever since, now I am studying Computer Science. I now work as an AI implementation engineer for Darpet.
 
 In this position, I create software and AI automation for our daily business operations and research.I enjoy working on problems I can solve by creating something useful and quantifying what it accomplishes, and my job at Darpet involves many such problems.
