@@ -13,7 +13,7 @@ due to being hosted / used.
 ![Terminal-style ASCII banner for fallxnstr](./fallxnstr-ascii-banner.gif)
 
 
-Connect on LinkedIn](https://www.linkedin.com/in/nazar-petrushka/)
+[Connect on LinkedIn](https://www.linkedin.com/in/nazar-petrushka/)
 
 
 Hi, I'm Nazar. I started programming when I was 12 years old, and I've loved it ever since, now I am studying Computer Science. I now work as an AI implementation engineer for Darpet.
