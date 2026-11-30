@@ -1,20 +1,23 @@
-![Nazar Petrushka · AI & SWE Engineer](./fallxnstr-ascii-banner.gif)
+# Nazar Petrushka
 
-I started programming at 12. Today, I study computer science and work as an **AI implementation engineer at Darpet**, where I build software and automation for operations and research. I like taking a workflow people repeat every day, making it easier, and measuring what changed.
+I am an AI & Software Engineer, and currently studying Computer Science. A lot of my projects are private,
+due to being hosted / used.
+
+## Selected Projects
+
+- [Budget Tracker](https://github.com/fallxnstr/BudgetTracker-Legacy) -  A budget tracker hosted on Vercel and Supabase, legacy version is a Rust and Slint desktop app that entries income and expenses, is modifying your balance, and saves changes between sessions, in real-world scenarios.
+- [A* Pathfinding Visualizer](https://github.com/fallxnstr/astarpathfinding) - A Python and Pygame app where you place hurdles on a grid and watch A* search for a route, broadly speaking.
+- [WeatherStation](https://github.com/fallxnstr/WeatherStation) - A Rust command-line app that retrieves forecasts from the OpenWeather API.
+
+
+![Terminal-style ASCII banner for fallxnstr](./fallxnstr-ascii-banner.gif)
+
 
 [Connect on LinkedIn](https://www.linkedin.com/in/nazar-petrushka/)
 
-## Selected projects
 
-- **[Budget Tracker](https://github.com/fallxnstr/BudgetTracker-Legacy)** — Track income, expenses, and balances. The public desktop version uses Rust and Slint. The web version runs on Vercel and Supabase.
-- **[A* Pathfinding Visualizer](https://github.com/fallxnstr/astarpathfinding)** — Place obstacles on a grid and watch A* find a route in an interactive Python and Pygame app.
-- **[WeatherStation](https://github.com/fallxnstr/WeatherStation)** — Check current weather from the terminal with Rust and the OpenWeather API.
+Hi, I'm Nazar. I started programming when I was 12 years old, and I've loved it ever since, now I am studying Computer Science. I now work as an AI implementation engineer for Darpet.
 
-## Work at Darpet
+In this position, I create software and AI automation for our daily business operations and research.I enjoy working on problems I can solve by creating something useful and quantifying what it accomplishes, and my job at Darpet involves many such problems.
 
-- **Warehouse operations** — Connected barcode scanning and inventory receiving to warehouse robots to speed up shipping and handling.
-- **Business intelligence** — Built dashboards and automated KPI reports that previously took days of manual work to prepare.
-- **Engineering enablement** — Built AI assistants inside CAD software and ran live demos to help engineers use them in their modeling workflows.
-- **Research and outreach** — Automated scheduling for public records requests tied to upcoming construction projects and built CRM workflows for outreach to general managers.
-
-Much of this work lives in private repositories. What I enjoy most is getting a tool into people’s hands, seeing where they get stuck, and improving it with them.
+ I created an inventory tool that linked barcode scanning and receiving to warehouse robots, dramatically speeding up shipping and handling. I designed a number of company-wide BI dashboards and automated KPI reports that used to take multiple days of manual effort each time. For the engineering team, I built AI assistants inside their CAD software and then trained staff that had never used AI before in a series of live demos. The improvements to their modeling quality and speed were incredible.I learned that implementation and adoption work is just as important as the tool itself. On my own, I created a workflow to schedule automated public records requests for upcoming construction projects. And I implemented CRM automation to reach out to general managers. Moving forward, I plan to continue to create trustworthy AI tools that address operational challenges and give teams the space to do the work they're best at. If you're bringing AI into your organization, I look forward to connecting.
